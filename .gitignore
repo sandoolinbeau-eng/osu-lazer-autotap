@@ -1,0 +1,14 @@
+# Build outputs
+**/bin/
+**/obj/
+*.user
+.vs/
+.idea/
+
+# Release staging (dist/ zip + SHA256SUMS.txt are tracked)
+dist/stage/
+
+# Local logs / scratch files
+*.log
+*.log.old
+*.tmp
