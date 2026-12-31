@@ -17,6 +17,7 @@ already loaded by osu!lazer.
 | `osu.Framework.dll` | `4d6ded3720aa9a2e3329e7a27ddef5862ead7686d2335db0e216f6ee512ef358` |
 | `osuTK.dll` | `7a19d933e8cddb1d18c8d7a464aaa74b2587d1361a1c65d83a01eda289944731` |
 
-osu!lazer is Copyright (c) ppy Pty Ltd and licensed under the MIT Licence
-(https://github.com/ppy/osu). These files are included only so the hook can be
-built against the exact game version it targets.
+osu!lazer is Copyright (c) 2025 ppy Pty Ltd <contact@ppy.sh> and licensed
+under the MIT Licence (https://github.com/ppy/osu); a copy of that licence is
+kept alongside these files in `refs/LICENCE`. They are included only so the
+hook can be built against the exact game version it targets.
